@@ -1,0 +1,40 @@
+.top {
+     border-style: solid;
+     border-width: 1px;
+     border-color: black;
+     text-align: center;
+}
+.menu  {
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    text-align: center;
+}
+.content {
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    text-align: center;
+}
+.content2 {
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    text-align: center;  
+}
+.side {
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    text-align: center;
+    float: right;
+}
+.bottom { 
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    text-align: center;
+}
+div {
+    display: flex;
+}
